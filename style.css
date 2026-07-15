@@ -1,0 +1,134 @@
+body{
+    background-color: black;
+}
+
+.asosiy{
+    width: 1200px;
+    height: 300px;
+    border-radius: 50px;
+    border: 4px solid white;
+    box-shadow: inset 0px 0px 20px white, 0px 0px 20px white;
+    position: relative;
+    bottom: 730px;
+    left: 17%;
+}
+
+
+
+
+.box1{
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
+    box-shadow: inset 0px 0px 20px white, 0px 0px 20px white;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBVdVHUBlix6kNBk5t9I2kylD6OM8Y8obHeySv9mSA03hxUsCpf6fYF38W&s=10);
+    position: relative;
+    animation: rasm1 5s linear infinite;
+}
+
+
+@keyframes rasm1{
+    0%{
+        left: 0%;
+        top: 0px;
+    }
+
+    50%{
+        left: 20%;
+        top: 0px;
+    }
+
+    75%,  100%{
+        left: 20%;
+        top: 300px;
+    }
+}
+
+
+.box2{
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
+    box-shadow: inset 0px 0px 20px white, 0px 0px 20px white;
+    background-image: url(https://images.wallpapersden.com/image/wl-the-foggy-forest-and-misty-pathway_93186.jpg);
+    position: relative;
+    animation: rasm2 5s linear infinite;
+}
+
+
+@keyframes rasm2{
+    0%{
+        left: 0%;
+        top: 400px;
+    }
+
+    50%{
+        left: 35%;
+        top: 400px;
+    }
+
+    75%, 100%{
+        left: 35%;
+        top: 50px;
+    }
+}
+
+
+
+.box3{
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
+    box-shadow: inset 0px 0px 20px white, 0px 0px 20px white;
+    background-image: url(https://img.wallscloud.net/uploads/thumb/2163764439/%D0%A0%D0%B0%D1%81%D1%81%D0%B2%D0%B5%D1%82,_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0,_%D0%B3%D0%BE%D1%80%D1%8B,_%D1%82%D1%83%D0%BC%D0%B0%D0%BD,_%D0%BB%D0%B5%D1%81,_%D1%83%D1%82%D1%80%D0%BE,_%D0%B2%D0%BE%D1%81%D1%85%D0%BE%D0%B4,_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D1%8C%D1%8F-250x250-MM-80.webp);
+    position: relative;
+    animation: rasm3 5s linear infinite;
+}
+
+
+@keyframes rasm3{
+    0%{
+        left: 92%;
+        top: -500px;
+    }
+
+    50%{
+        left: 50%;
+        top: -500px;
+    }
+
+    75%, 100%{
+        left: 50%;
+        top: -200px;
+    }
+}
+
+
+
+.box4{
+    width: 250px;
+    height: 250px;
+    border-radius: 50px;
+    box-shadow: inset 0px 0px 20px white, 0px 0px 20px white;
+    background-image: url(https://img.wallscloud.net/uploads/thumb/2673255364/%D0%9F%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6,_%D0%BF%D1%80%D0%B8%D1%80%D0%BE%D0%B4%D0%B0,_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B0,_%D1%88%D0%BE%D1%81%D1%81%D0%B5,_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82,_%D0%B2%D0%BE%D1%81%D1%85%D0%BE%D0%B4,_%D0%BB%D0%B5%D1%81-250x250-MM-80.webp);
+    position: relative;
+    animation: rasm4 5s linear infinite;
+}
+
+
+@keyframes rasm4{
+    0%{
+        left: 92%;
+        top: -90px;
+    }
+
+    50%{
+        left: 65%;
+        top: -100px;
+    }
+
+    75%, 100%{
+        left: 65%;
+        top: -450px;
+    }
+}
